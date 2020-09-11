@@ -11,7 +11,7 @@ There are 2 main types of STT models that we provide:
 
 ## CE
 
-Basically everything listed in this repository is published under GNU AGPL [License](https://github.com/snakers4/silero-models/blob/master/LICENSE). Everything is provided as is, a no commercial support / feature-requests / liability is implied.
+Basically everything listed in this repository is published under GNU AGPL [License](https://github.com/snakers4/silero-models/blob/master/LICENSE). Everything is provided as is, no commercial support / feature-requests / liability is implied.
 
 ## EE
 
