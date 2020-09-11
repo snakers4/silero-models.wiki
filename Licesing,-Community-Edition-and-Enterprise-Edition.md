@@ -30,7 +30,7 @@ A brief comparison of perks:
 | Support                 | :x:                | :heavy_check_mark: |
 | Production ready        | :x:                | :heavy_check_mark: |
 | **Extra features**      |                    |                    |
-| Speaker ID            | :x:                | :heavy_check_mark: |
+| Speaker ID              | :x:                | :heavy_check_mark: |
 | Gender classifier       | :x:                | :heavy_check_mark: |
 | Emotion detection       | :x:                | :heavy_check_mark: |
 
