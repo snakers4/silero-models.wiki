@@ -34,4 +34,4 @@ A brief comparison of perks:
 | Gender classifier       | :x:                | :heavy_check_mark: |
 | Emotion detection       | :x:                | :heavy_check_mark: |
 
-(*)  Provided that you respect the Licence.
+(*)  Provided that you respect the [License](https://github.com/snakers4/silero-models/blob/master/LICENSE).
