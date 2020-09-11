@@ -10,4 +10,4 @@ TBD
 
 # Licensing and Tiers
 
-- CE and EE [differences](https://github.com/snakers4/silero-models/wiki/Licesing,-Community-Edition-and-Enterprise-Edition) 
+- CE and EE [differences](https://github.com/snakers4/silero-models/wiki/Licensing,-Community-Edition-and-Enterprise-Edition) 
