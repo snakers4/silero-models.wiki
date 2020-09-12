@@ -1,10 +1,10 @@
 Welcome to the silero-models wiki!
 
-# Getting started:
+# Getting started
 
 TBD
 
-# Quality and Metrics:
+# Quality and Metrics
 
 - [Quality Benchmarks](https://github.com/snakers4/silero-models/wiki/Quality-Benchmarks)
 - [Performance Benchmarks](https://github.com/snakers4/silero-models/wiki/Performance-Benchmarks)
