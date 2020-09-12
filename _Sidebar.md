@@ -1,0 +1,11 @@
+  * [Home](https://github.com/snakers4/silero-models/wiki)
+  * Getting Started
+    * [Quickstart](https://github.com/snakers4/silero-models/blob/master/README.md#getting-started)
+    * [PyTorch](https://github.com/snakers4/silero-models#pytorch)
+    * [ONNX](https://github.com/snakers4/silero-models#onnx)
+  * Benchmarks:
+    * [Quality Benchmarks](https://github.com/snakers4/silero-models/wiki/Quality-Benchmarks)
+    * [Performance Benchmarks](https://github.com/snakers4/silero-models/wiki/Performance-Benchmarks)
+  * Licensing:
+    * [License](https://github.com/snakers4/silero-models/blob/master/LICENSE)
+    * CE and EE [Tiers](https://github.com/snakers4/silero-models/wiki/Licensing-and-Tiers)
