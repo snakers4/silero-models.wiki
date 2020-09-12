@@ -4,9 +4,10 @@ Welcome to the silero-models wiki!
 
 TBD
 
-# Quality:
+# Quality and Metrics:
 
-- [Benchmarks](https://github.com/snakers4/silero-models/wiki/STT-Benchmarks)
+- [Quality Benchmarks](https://github.com/snakers4/silero-models/wiki/STT-Benchmarks)
+- [Performance Benchmarks](https://github.com/snakers4/silero-models/wiki/Model-size-and-speed)
 
 # Licensing and Tiers
 
