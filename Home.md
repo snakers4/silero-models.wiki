@@ -2,7 +2,7 @@ Welcome to the silero-models wiki!
 
 # Getting started
 
-TBD
+- See main [README](https://github.com/snakers4/silero-models/blob/master/README.md#getting-started)
 
 # Quality and Metrics
 
