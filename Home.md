@@ -6,7 +6,7 @@ TBD
 
 # Quality and Metrics:
 
-- [Quality Benchmarks](https://github.com/snakers4/silero-models/wiki/STT-Benchmarks)
+- [Quality Benchmarks](https://github.com/snakers4/silero-models/wiki/Quality-Benchmarks)
 - [Performance Benchmarks](https://github.com/snakers4/silero-models/wiki/Performance-Benchmarks)
 
 # Licensing and Tiers
