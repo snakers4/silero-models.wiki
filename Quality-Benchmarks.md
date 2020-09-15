@@ -84,7 +84,22 @@ All of the below metrics are WER (word error rate).
 
 ### DE V1
 
-TBD
+At the moment of this test, there was no premium model available for Google.
+There were several models for several regions, but with minor differences we chose the default German model.
+
+| Dataset                       | CE   | EE   | Google |
+|-------------------------------|------|------|--------|
+| **AudioBooks**                |      |      |        |
+| de_caito_manifest_val         | 12.5 | 8.7  | 19.5   |
+|                               |      |      |        |
+| **Narration**                 |      |      |        |
+| de_voxforge_manifest_val      | 3.8  | 2.3  | 5.9    |
+|                               |      |      |        |
+| **In the wild**               |      |      |        |
+| de_common_voice_test_manifest | 28.0 | 17.6 | 16.1   |
+| de_common_voice_val_manifest  | 24.9 | 15.0 | 14.0   |
+| de_telekinect_dev_manifest    | 28.1 | 18.6 | 13.5   |
+| de_telekinect_test_manifest   | 28.3 | 19.4 | 15.7   |
 
 ### ES V1
 
