@@ -3,6 +3,7 @@
     - [Model Sizes](#model-sizes)
     - [Speed Benchmarks](#speed-benchmarks)
   
+# 🚀 Model Size and Benchmarks
 
 Our design philosophy is to provide high quality compact models balancing between capacity and adequate quality.
 
@@ -10,7 +11,6 @@ It is widely known (also confirmed by our own research) that you can get increme
 
 There are novel techniques that might enable packing models close to EE performance into packages as small as 10-20 MB, but for now the lowest we could achieve was about 50 MB for EE models.
 
-# Model Size and Benchmarks
 
 ## Latest
 
