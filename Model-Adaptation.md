@@ -1,7 +1,7 @@
-# 💎 Improving STT Quality
+# 💎 Improving Quality
 
 We often discuss model adaptation / tuning for particular use-cases with our clients.
-Generally with our tech it is possible to do so without losing generalization of the core solution.
+Generally with our tech it is possible to do so without losing the generalization of the core solution (which is paramount because you want your solution to be resilient).
 
 ## On Generalization
 
@@ -10,13 +10,15 @@ Let's start-off with a brief discussion of generalization. There are 2 kinds of 
 - Ones that work relatively well out-of-the box on any reasonable data;
 - Ones that do not work on a "cold start", i.e. without training acoustic or language models;
 
-Of course it is impossible to be 100% domain / codec / noise / vocabulary agnostic. But it is important to understand, that "quality" heavily depends on noise level and domain peculiarities. We often encountered that people wrongfully compare general domain-agnostic solutions with solutions heavily tuned on particular domains.
+Of course it is impossible to be 100% domain / codec / noise / vocabulary agnostic. But it is important to understand, that "quality" heavily depends on noise level and domain peculiarities. We often encountered that people wrongfully compare general domain-agnostic solutions with solutions heavily tuned on particular domains. _A domain-tailored model automatically gets a boost of 5-10 WER just because it loses its generality_.
 
-In a nutshell solution A may start off with 30% WER as-is and solution B may not start out-of-the-box at all but show 25% WER after some investment of time and effort. It does not mean necessarily that A > B or B > A, but most likely it means that B is much more fragile than A.
+In a nutshell solution `A` may start off with 30% WER as-is and solution `B` may not start out-of-the-box at all but show 25% WER after some investment of time and effort. It does not mean necessarily that `A > B` or `B > A`, but most likely it means that `B` **is much more fragile than** `A`.
 
-When heavily researching the market in Russian we noticed that solutions available on the market are (i) either do not work in a cold start (ii) or are prohibitively priced. It goes without saying that no solution provider even bothered to provide any decent quality measurements. Our design philosophy implies that our models should in general try to work on all domains at least decently.
+When heavily researching the market for Russian STT we noticed that solutions available on the market: (i) either do not work from a cold start (ii) or are prohibitively priced and have strings attached. It goes without saying that no solution provider ever bothered to provide any decent quality measurements. Our design philosophy implies that our models should in general try to work on all domains at least decently.
 
 Also if you try our CE-models you may wrongfully assign more importance to the fact that CE models tend to produce not visually pleasing outputs from time to time. But in fact this is merely the distinction of our CE and EE tiers.
+
+Read further to see how to do your best to solve these artifacts.
 
 ## Improving Quality
 
@@ -55,7 +57,7 @@ In general it depends, but commonly we stumbled on 2 main types of solutions:
 ## Which One to Pick?
 
 In real large-scale applications, it is simple really. You should apply all of the methods at the same time.
-They just different time-scales and returns on efforts.
+They just have different time-scales and returns on efforts.
 
 ## References
 
