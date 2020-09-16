@@ -34,7 +34,7 @@ All of the below benchmarks and estimates were run on 6 cores (12 threads) of AM
 - Split into batches of 1, 5, 10, 25 files
 - Measure how long it takes to process a batch of a given size on CPU
 - On GPU our models are so fast that batch size and audio length do no really matter (in practical cases)
-- We measure how many seconds of audio per second one processor core can process. This is similer to `1 / RTF` per core
+- We measure how many seconds of audio per second one processor core can process. This is similar to `1 / RTF` per core
 
 **We report results for the following types of models:**
 
