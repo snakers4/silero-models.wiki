@@ -14,7 +14,9 @@ Translate this [article](https://www.silero.ai/stt-quality-metrics/).
 
 # Caveats
 
-Unlike many solutions available off-the-shelf our models (expecially the Enterprise Edition models) feature generalization across the following domains:
+## Overall Quality
+
+Unlike many solutions available off-the-shelf our models (especially the Enterprise Edition models) feature generalization across the following domains:
 
 - Video;
 - Lectures;
@@ -25,6 +27,19 @@ Unlike many solutions available off-the-shelf our models (expecially the Enterpr
 Any "in-the-wild" speech with sufficient SNR and recording quality should work reasonably fine by design. The main caveat is that our models **work poorly with far-field audio and extremely noisy audio**.
 
 Though our models work fine with 8kHz audio (phone calls), for simplicity we always resample to 16 kHz. Robustness is built into the models themselves.
+
+## Visually Pleasing Transcriptions
+
+Be prepared that sometimes the CE-model has hard time producing visually pleasing transcriptions, though the results are phonetically similar. 
+
+This is usually solved one way or another:
+
+1. Limiting the model to a very narrow domain (i.e. speech commands);
+2. Adding an external traditional (n-gram) or more modern (DL-based) language model(s) and performing some sort of fusion / re-scoring;
+3. Using much larger (hence slower) model;
+
+Options (1) and (3) contradict our design philosophy and in general limit the real life applicability of models.
+We are firm believers that technology should be embarrassingly simple to use (i.e. one line of code). Naturally we have solved these challenges with the EE edition of our models, but at this stage we are still not ready to publish the embarrassingly simple EE models that fulfill the same criteria (i.e. all compute graph triggered by one line of code).
 
 # Models
 
