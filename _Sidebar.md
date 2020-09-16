@@ -9,3 +9,5 @@
   * Licensing:
     * [License](https://github.com/snakers4/silero-models/blob/master/LICENSE)
     * CE and EE [Tiers](https://github.com/snakers4/silero-models/wiki/Licensing-and-Tiers)
+  * Services:
+    * [Model Adaptation](https://github.com/snakers4/silero-models/wiki/Model-Adaptation)
