@@ -4,7 +4,7 @@
   - [My model works poorly on domain X!](#my-model-works-poorly-on-domain-x)
 
 
-# FAQ
+# 👀 FAQ
 
 This section contains answers frequently asked questions.
 
