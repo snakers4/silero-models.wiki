@@ -103,4 +103,26 @@ There were several models for several regions, but with minor differences we cho
 
 ### ES V1
 
-TBD
+For Spanish, we chose the region (US) where a Premium model was available.
+Judging by the benchmark results, Google heavily relies on the data it sources from Android most likely due to large population and less regulation.
+Note that most "dialect" recordings are quite clean, but pronunciation varies.
+
+| Dataset                     	| CE   	| EE   	| Google | Google Phone Premium |
+|-----------------------------	|------	|------	|--------|----------------------|
+| **AudioBooks**              	|      	|      	|        |                      |
+| es_caito_val                	| 7.7  	| 5.7  	| 20.3   | 22.3                 |
+|                             	|      	|      	|        |                      |
+| **Narration**                	|      	|      	|        |                      |
+| es_voxforge_val             	| 1.4  	| 1.1  	| 18.1   | 19.4                 |
+|                             	|      	|      	|        |                      |
+| **In the wild**              	|      	|      	|        |                      |
+| es_common_voice_test        	| 22.0 	| 14.4 	| 27.2   | 23.1                 |
+| es_common_voice_val         	| 20.1 	| 13.0 	| 24.5   | 19.6                 |
+|                             	|      	|      	|        |                      |
+| **Dialects**                 	|      	|      	|        |                      |
+| es_dialects_argentinian_val 	| 19.0 	| 12.9 	| 11.8   | 6.7                  |
+| es_dialects_chilean_val     	| 19.8 	| 13.7 	| 8.9    | 6.6                  |
+| es_dialects_columbian_val   	| 18.4 	| 11.9 	| 7.8    | 5.4                  |
+| es_dialects_peruvian_val    	| 14.4 	| 9.1  	| 6.2    | 4.7                  |
+| es_dialects_puerto_rico_val 	| 21.1 	| 14.5 	| 7.9    | 6.0                  |
+| es_dialects_venezuela_val   	| 19.2 	| 13.2 	| 8.2    | 6.4                  |
