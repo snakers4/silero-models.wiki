@@ -2,7 +2,7 @@
   - [CE](#ce)
   - [EE](#ee)
 
-# Tiers
+# 💵 Tiers
 
 There are 2 main types of STT models that we provide:
 
