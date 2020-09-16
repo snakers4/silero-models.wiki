@@ -1,20 +1,25 @@
-- [Methodology](#methodology)
-- [Caveats](#caveats)
-- [Models](#models)
-  - [Latest](#latest)
-    - [EN V1](#en-v1)
-    - [DE V1](#de-v1)
-    - [ES V1](#es-v1)
+- [Quality Benchmarks](#quality-benchmarks)
+  - [Methodology](#methodology)
+  - [Caveats](#caveats)
+    - [Overall Quality](#overall-quality)
+    - [Visually Pleasing Transcriptions](#visually-pleasing-transcriptions)
+  - [Models](#models)
+    - [Latest](#latest)
+      - [EN V1](#en-v1)
+      - [DE V1](#de-v1)
+      - [ES V1](#es-v1)
+
+# Quality Benchmarks
 
 For your convenience, we provide a set of benchmarks on publicly available datasets. We chose Google's STT as a decent approximation of a high quality enterprise solution available commercially and in many languages.
 
-# Methodology
+## Methodology
 
 Translate this [article](https://www.silero.ai/stt-quality-metrics/).
 
-# Caveats
+## Caveats
 
-## Overall Quality
+### Overall Quality
 
 Unlike many solutions available off-the-shelf our models (especially the Enterprise Edition models) feature generalization across the following domains:
 
@@ -28,7 +33,7 @@ Any "in-the-wild" speech with sufficient SNR and recording quality should work r
 
 Though our models work fine with 8kHz audio (phone calls), for simplicity we always resample to 16 kHz. Robustness is built into the models themselves.
 
-## Visually Pleasing Transcriptions
+### Visually Pleasing Transcriptions
 
 Be prepared that sometimes the CE-model has hard time producing visually pleasing transcriptions, though the results are phonetically similar. 
 
@@ -41,9 +46,9 @@ This is usually solved one way or another:
 Options (1) and (3) contradict our design philosophy and in general limit the real life applicability of models.
 We are firm believers that technology should be embarrassingly simple to use (i.e. one line of code). Naturally we have solved these challenges with the EE edition of our models, but at this stage we are still not ready to publish the embarrassingly simple EE models that fulfill the same criteria (i.e. all compute graph triggered by one line of code).
 
-# Models
+## Models
 
-## Latest
+### Latest
 
 - All of these tests were run in early September 2020;
 - Google was used as a main reference in terms of quality;
@@ -52,7 +57,7 @@ We are firm believers that technology should be embarrassingly simple to use (i.
 
 All of the below metrics are WER (word error rate).
 
-### EN V1
+#### EN V1
 
 | Dataset                              | Silero CE | Silero EE | Google Video Premium | Google Phone Premium |
 |--------------------------------------|-----------|-----------|----------------------|----------------------|
@@ -97,7 +102,7 @@ All of the below metrics are WER (word error rate).
 | en_voices_rm4_ceo_none_lav_manifest             | 50.3      | 46.1      | 42.9                 | 52.5                 |
 | en_voices_rm3_far_none_stu_manifest             | 78.9      | 78.3      | 68.8                 | 81.6                 |
 
-### DE V1
+#### DE V1
 
 At the moment of this test, there was no premium model available for Google.
 There were several models for several regions, but with minor differences we chose the default German model.
@@ -116,7 +121,7 @@ There were several models for several regions, but with minor differences we cho
 | de_telekinect_dev_manifest    | 28.1 | 18.6 | 13.5   |
 | de_telekinect_test_manifest   | 28.3 | 19.4 | 15.7   |
 
-### ES V1
+#### ES V1
 
 For Spanish, we chose the region (US) where a Premium model was available.
 Judging by the benchmark results, Google heavily relies on the data it sources from Android most likely due to large population and less regulation.
@@ -141,3 +146,4 @@ Note that most "dialect" recordings are quite clean, but pronunciation varies.
 | es_dialects_peruvian_val    	| 14.4 	| 9.1  	| 6.2    | 4.7                  |
 | es_dialects_puerto_rico_val 	| 21.1 	| 14.5 	| 7.9    | 6.0                  |
 | es_dialects_venezuela_val   	| 19.2 	| 13.2 	| 8.2    | 6.4                  |
+
