@@ -8,6 +8,7 @@ A few general rules of thumb:
 
 - Generally it does not make sense to just use Common Voice - the resulting model will have problems with generalization;
 - Usually it takes some effort to collect enough data to build a decent model;
+- Ideally the proper way is to source as much training data as possible, but test/val datasets may cover **many more domains** to test generalization;
 - The more diverse data you have - the better model will be;
 
 Please do not hesitate to contact us directly for advice. CE models will always stay public for all languages. From time-to-time we will re-train all of our models when we achieve some fundamental breakthroughs in our research.
