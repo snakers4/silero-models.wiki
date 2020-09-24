@@ -2,9 +2,13 @@ Welcome to the silero-models wiki!
 
 You can start with these pages:
 
-# Getting started
+# Getting Started
 
 - See main [README](https://github.com/snakers4/silero-models/blob/master/README.md#getting-started)
+
+# Community Service
+
+- Adding new [languages](https://github.com/snakers4/silero-models/wiki/Adding-New-Languages)
 
 # Quality and Metrics
 
