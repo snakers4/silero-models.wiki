@@ -11,4 +11,5 @@
     * CE and EE [Tiers](https://github.com/snakers4/silero-models/wiki/Licensing-and-Tiers)
   * Services:
     * [Model Adaptation](https://github.com/snakers4/silero-models/wiki/Model-Adaptation)
+    * [Adding New Languages](https://github.com/snakers4/silero-models/wiki/Adding-New-Languages)
   * [FAQ](https://github.com/snakers4/silero-models/wiki/FAQ)
