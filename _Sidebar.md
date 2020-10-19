@@ -6,6 +6,7 @@
   * Benchmarks:
     * [Quality Benchmarks](https://github.com/snakers4/silero-models/wiki/Quality-Benchmarks)
     * [Performance Benchmarks](https://github.com/snakers4/silero-models/wiki/Performance-Benchmarks)
+    * [Methodology](https://github.com/snakers4/silero-models/wiki/Methodology)
   * Licensing:
     * [License](https://github.com/snakers4/silero-models/blob/master/LICENSE)
     * CE and EE [Tiers](https://github.com/snakers4/silero-models/wiki/Licensing-and-Tiers)
