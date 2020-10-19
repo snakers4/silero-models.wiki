@@ -14,8 +14,7 @@
 For your convenience, we provide a set of benchmarks on publicly available datasets. We chose Google's STT as a decent approximation of a high quality enterprise solution available commercially and in many languages.
 
 ## Methodology
-
-Translate this [article](https://www.silero.ai/stt-quality-metrics/).
+Our approach is described in this [article](https://github.com/snakers4/silero-models/wiki/Methodology).
 
 ## Caveats
 
