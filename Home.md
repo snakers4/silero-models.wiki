@@ -14,6 +14,7 @@ You can start with these pages:
 
 - [Quality Benchmarks](https://github.com/snakers4/silero-models/wiki/Quality-Benchmarks)
 - [Performance Benchmarks](https://github.com/snakers4/silero-models/wiki/Performance-Benchmarks)
+- [Methodology](https://github.com/snakers4/silero-models/wiki/Methodology)
 
 # Licensing and Tiers
 
