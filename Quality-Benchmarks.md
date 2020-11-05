@@ -6,8 +6,10 @@
   - [Models](#models)
     - [Latest](#latest)
       - [EN V1](#en-v1)
+      - [EN V2](#en-v2)
       - [DE V1](#de-v1)
       - [ES V1](#es-v1)
+
 
 # 🥇 Quality Benchmarks
 
@@ -100,6 +102,55 @@ All of the below metrics are WER (word error rate).
 | en_voices_rm3_clo_musi_stu_manifest             | 46.9      | 43        | 38.1                 | 51.8                 |
 | en_voices_rm4_ceo_none_lav_manifest             | 50.3      | 46.4      | 42.9                 | 52.5                 |
 | en_voices_rm3_far_none_stu_manifest             | 78.9      | 78.3      | 68.8                 | 81.6                 |
+| en_nsc_val_manifest_part1                       | 31.7      | 24.4      | NA                   | NA                   |
+| en_nsc_val_manifest_part2                       | 67.0      | 60.9      | NA                   | NA                   |
+
+#### EN V2
+
+| Dataset                              | Silero CE | Silero EE | Google Video Premium | Google Phone Premium |
+|--------------------------------------|-----------|-----------|----------------------|----------------------|
+| **AudioBooks**                       |           |           |                      |                      |
+| en_v001_librispeech_test_clean       | 8.7       | 6.9       | 7.8                  | 8.7                  |
+| en_librispeech_val                   | 14.5      | 11.7      | 11.3                 | 13.1                 |
+| en_librispeech_test_other            | 20.6      | 17.4      | 16.2                 | 19.1                 |
+|                                      |           |           |                      |                      |
+| **Lecture / speech**                 |           |           |                      |                      |
+| en_multi_ted_test_he                 | 15.0      | 11.5      | 15.3                 | 14.1                 |
+| en_multi_ted_test_common             | 20.7      | 17.3      | 16.9                 | 16                   |
+| en_multi_ted_val                     | 22.9      | 19.9      | 22.7                 | 20.8                 |
+|                                      |           |           |                      |                      |
+| **In the wild**                      |           |           |                      |                      |
+| en_common_voice_val                  | 27.1      | 20.3      | 20.8                 | 20.8                 |
+| en_common_voice_test                 | 32.1      | 25.3      | 22.2                 | 24                   |
+|                                      |           |           |                      |                      |
+| **VOIP / calls**                     |           |           |                      |                      |
+| en_voip_test                         | 11.4      | 10.8       | 19.7                | 18.3                 |
+|                                      |           |           |                      |                      |
+| **British Dialects**                   |           |           |                      |                      |
+| en_uk_dialects_midlands_english_female | 15.7      | 10.4      | 9.6                  | 8.4                  |
+| en_uk_dialects_southern_english_female | 16.6      | 11.6      | 10.8                 | 9.3                  |
+| en_uk_dialects_welsh_english_female    | 16.9      | 11.9      | 20.5                 | 10.5                 |
+| en_uk_dialects_southern_english_male   | 17.4      | 12.6      | 11.5                 | 10.6                 |
+| en_uk_dialects_welsh_english_male      | 17.8      | 13.1      |                      | 12.1                 |
+| en_uk_dialects_northern_english_male   | 19.7      | 13.7      | 15.5                 | 11.7                 |
+| en_uk_dialects_scottish_english_male   | 20.5      | 14.6      | 10                   | 11.3                 |
+| en_uk_dialects_midlands_english_male   | 21.4      | 16.1      | 11.8                 | 10.3                 |
+| en_uk_dialects_northern_english_female | 21.3      | 15.5      | 15                   | 12.7                 |
+| en_uk_dialects_scottish_english_female | 21.8      | 15.4      | 13.5                 | 12.6                 |
+| en_uk_dialects_irish_english_male      | 32.5      | 25.7      | 25.5                 | 21.9                 |
+|                                                 |           |           |                      |                      |
+| **Far-field / very noisy**                      |           |           |                      |                      |
+| en_voices_rm2_clo_none_stu_manifest             | 17.5      | 14.1      | 21.5                 | 27                   |
+| en_voices_rm2_far_none_lav_manifest             | 31.6      | 27.0      | 27.5                 | 42.3                 |
+| en_voices_rm4_far_none_stu_manifest             | 33.7      | 29.3      | 43.2                 | 43.2                 |
+| en_voices_rm3_clo_none_stu_manifest             | 34.7      | 30.4      | 28.6                 | 40.8                 |
+| en_voices_rm2_far_musi_stu_manifest             | 35.9      | 31.5      | 30.6                 | 42.4                 |
+| en_voices_rm2_far_babb_stu_manifest             | 39.8      | 35.7      | 38.5                 | 48.2                 |
+| en_voices_rm3_clo_musi_stu_manifest             | 47.2      | 43.5      | 38.1                 | 51.8                 |
+| en_voices_rm4_ceo_none_lav_manifest             | 50.0      | 46.3      | 42.9                 | 52.5                 |
+| en_voices_rm3_far_none_stu_manifest             | 78.3      | 78.0      | 68.8                 | 81.6                 |
+| en_nsc_val_manifest_part1                       | 18.3      | 13.9      | NA                   | NA                   |
+| en_nsc_val_manifest_part2                       | 31.7      | 28.5      | NA                   | NA                   |
 
 #### DE V1
 
