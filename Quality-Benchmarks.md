@@ -51,7 +51,6 @@ We are firm believers that technology should be embarrassingly simple to use (i.
 
 ### Latest
 
-- All of these tests were run in early September 2020;
 - Google was used as a main reference in terms of quality;
 - CE = Community Edition;
 - EE = Enterprise Edition;
@@ -59,6 +58,8 @@ We are firm believers that technology should be embarrassingly simple to use (i.
 All of the below metrics are WER (word error rate).
 
 #### EN V1
+
+All of these tests were run in early September 2020.
 
 | Dataset                              | Silero CE | Silero EE | Google Video Premium | Google Phone Premium |
 |--------------------------------------|-----------|-----------|----------------------|----------------------|
@@ -107,6 +108,9 @@ All of the below metrics are WER (word error rate).
 
 #### EN V2
 
+Google tests were run in early September 2020.
+EN V2 metrics updated in early November 2020.
+
 | Dataset                              | Silero CE | Silero EE | Google Video Premium | Google Phone Premium |
 |--------------------------------------|-----------|-----------|----------------------|----------------------|
 | **AudioBooks**                       |           |           |                      |                      |
@@ -154,6 +158,8 @@ All of the below metrics are WER (word error rate).
 
 #### DE V1
 
+All of these tests were run in early September 2020.
+
 At the moment of this test, there was no premium model available for Google.
 There were several models for several regions, but with minor differences we chose the default German model.
 
@@ -172,6 +178,8 @@ There were several models for several regions, but with minor differences we cho
 | de_telekinect_test_manifest   | 28.3 | 19.4 | 15.7   |
 
 #### ES V1
+
+All of these tests were run in early September 2020.
 
 For Spanish, we chose the region (US) where a Premium model was available.
 Judging by the benchmark results, Google heavily relies on the data it sources from Android most likely due to large population and less regulation.
