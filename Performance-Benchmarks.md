@@ -81,6 +81,7 @@ We are not yet decided on which speed improvements should trickle down from EE t
 | Hyper threading        | +               | +                |
 | AVX2 instructions      | Not necessary   | Not necessary    |
 | Compatible GPUs        | (*)             | (*)              |
+| GPU count              | 1               | 1                |
 |                        |                 |                  |
 | **Metrics**            | **8 "threads"** | **16 "threads"** |
 | Mean latency, ms       | 280             | 320              |
