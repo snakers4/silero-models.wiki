@@ -40,31 +40,23 @@ All of the below benchmarks and estimates were run on 6 cores (12 threads) of AM
 **We report results for the following types of models:**
 
 - FP32 (baseline)
-- FP32 + Fused (**CE**)
+- FP32 + Fused (**CE v1**)
 - FP32 + INT8 
 - FP32 Fused + INT8 
-- Full INT8 + Fused (**EE**)
-- Best (**EE**, quantized, compiled, further improved and optimized)
+- Full INT8 + Fused (**EE, small**)
+- Best / `xsmall` (**EE, xsmall**, quantized, compiled, further improved and optimized)
+- `xxsmall` - cutting edge model, used in `EE` distros
 
 Seconds of audio per second per core (`1 / RTF` per core):
 
-| Batch   size 	| FP32 	| FP32 + Fused 	| FP32 + INT8 	| FP32 Fused + INT8 	| Full INT8 + Fused 	|  New Best 	|
-|--------------	|------	|--------------	|-------------	|-------------------	|-------------------	| --------------|
-| 1            	| 7.7  	| 8.8          	| 8.8         	| 9.1               	| 11.0              	| 22.6          |
-| 5            	| 11.8 	| 13.6         	| 13.6        	| 15.6              	| 17.5              	| 29.8          |
-| 10           	| 12.8 	| 14.6         	| 14.6        	| 16.7              	| 18.0              	| 29.3          |
-| 25           	| 12.9 	| 14.9         	| 14.9        	| 17.9              	| 18.7              	| 29.8          |
+| Batch   size 	| FP32 	| FP32 + Fused 	| FP32 + INT8 	| FP32 Fused + INT8 	| Full INT8 + Fused 	|  New Best (xsmall) 	| xxsmall |
+|--------------	|------	|--------------	|-------------	|-------------------	|-------------------	| ----------------------| --------|
+| 1            	| 7.7  	| 8.8          	| 8.8         	| 9.1               	| 11.0              	| 22.6                  | 33.8    |
+| 5            	| 11.8 	| 13.6         	| 13.6        	| 15.6              	| 17.5              	| 29.8                  | 50.4    |
+| 10           	| 12.8 	| 14.6         	| 14.6        	| 16.7              	| 18.0              	| 29.3                  | 53.3    |
+| 25           	| 12.9 	| 14.9         	| 14.9        	| 17.9              	| 18.7              	| 29.8                  | 49.2    |
 
-Improvements compared to baseline:
-
-| Batch   size  | FP32 + Fused 	| FP32 + INT8 	| FP32 Fused + INT8 	| Full INT8 + Fused 	|  New Best 	|
-|-------------- |--------------	|-------------	|-------------------	|-------------------	| --------------|
-| 1  	    	| 14%          	| 14%         	| 18%               	| 42%               	| 193%          |
-| 5  	    	| 16%          	| 16%         	| 32%               	| 48%               	| 153%          |
-| 10 	    	| 15%          	| 15%         	| 31%               	| 41%               	| 130%          |
-| 25 	    	| 15%          	| 15%         	| 39%               	| 44%               	| 130%          |
-
-![image](https://user-images.githubusercontent.com/12515440/101142640-ee52e800-3626-11eb-98e3-65b0e47ba91f.png)
+![image](https://user-images.githubusercontent.com/12515440/109759235-bfd0b300-7bfd-11eb-9003-8f7923ac73e7.png)
 
 We are not yet decided on which speed improvements should trickle down from EE to CE for which languages.
 
