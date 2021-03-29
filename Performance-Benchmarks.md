@@ -1,7 +1,7 @@
 - [Model Size and Benchmarks](#model-size-and-benchmarks)
   - [STT](#stt)
-    - [Speed Benchmarks](#speed-benchmarks)
-    - [Full End-To-End Distro Sizing and Performance](#full-end-to-end-distro-sizing-and-performance)
+    - [CE Speed Benchmarks](#ce-speed-benchmarks)
+    - [EE Distro Sizing and Performance](#ee-distro-sizing-and-performance)
        - [GPU Accelerated Sizing](#gpu-accelerated-sizing)
        - [CPU Accelerated Sizing](#cpu-accelerated-sizing)
   - [TTS](#tts)
@@ -19,7 +19,7 @@ There are novel techniques that might enable packing models close to EE performa
 
 ## STT
 
-### Speed Benchmarks
+### CE Speed Benchmarks
 
 It is customary to publish Multiply-Adds or FLOPS as a measure of compute required, but we prefer just sharing model sizes and tests on commodity hardware.
 
@@ -56,7 +56,7 @@ Seconds of audio per second per core (`1 / RTF` per core):
 
 We are not yet decided on which speed improvements should trickle down from EE to CE for which languages.
 
-### Full End-To-End Distro Sizing and Performance
+### EE Distro Sizing and Performance
 
 #### GPU Accelerated Sizing
 
