@@ -1,7 +1,13 @@
 - [Model Size and Benchmarks](#model-size-and-benchmarks)
-  - [Latest](#latest)
-    - [Model Sizes](#model-sizes)
+  - [STT](#stt)
     - [Speed Benchmarks](#speed-benchmarks)
+    - [Full End-To-End Distro Sizing and Performance](#full-end-to-end-distro-sizing-and-performance)
+       - [GPU Accelerated Sizing](#gpu-accelerated-sizing)
+       - [CPU Accelerated Sizing](#cpu-accelerated-sizing)
+  - [TTS](#tts)
+    - [V1](#v1)
+    
+
   
 # 🚀 Model Size and Benchmarks
 
@@ -11,17 +17,7 @@ It is widely known (also confirmed by our own research) that you can get increme
 
 There are novel techniques that might enable packing models close to EE performance into packages as small as 10-20 MB, but for now the lowest we could achieve was about 50 MB for EE models.
 
-
-## Latest
-
-### Model Sizes
-
-| Model	| Params, M | Model size CE, MB	| Model size EE, MB|
-|------	|-----------|-------------------|------------------|
-| EN V1 | 45.6      | 182               | ~45.5 (EE)       |
-| DE V1	| 45.6      | 182               | ~45.5 (EE)       |
-| ES V1 | 52.8      | 211               | ~52.75 (EE)      |
-| New   | ~20-30    | ?                 | ~35 (EE)         |
+## STT
 
 ### Speed Benchmarks
 
@@ -62,7 +58,7 @@ We are not yet decided on which speed improvements should trickle down from EE t
 
 ### Full End-To-End Distro Sizing and Performance
 
-### GPU Accelerated Sizing
+#### GPU Accelerated Sizing
 
 | **Sizing**             | **Minimal**     | **Recommended**  |
 |------------------------|-----------------|------------------|
@@ -91,7 +87,7 @@ We are not yet decided on which speed improvements should trickle down from EE t
 - Any single-slot Nvidia Quadro 8+GB RAM (TDP 100 - 150W) (blower fan or passive);
 - Nvidia Tesla T4 (passive) TDP 75W;
 
-### CPU Accelerated Sizing
+#### CPU Accelerated Sizing
 
 
 | **Sizing**             | **Minimal**     | **Recommended**  |
@@ -114,3 +110,59 @@ We are not yet decided on which speed improvements should trickle down from EE t
 | 1 / RTF / CPU cores    | 4.6             | 4.4              |
 
 
+## TTS
+
+### V1
+
+Speed is the next important defining property of the model, and to measure the speed of synthesis we use the following simple metrics:
+
+- RTF (Real Time Factor) - time the synthesis takes divided by audio duration;
+- RTS = 1 / RTF (Real Time Speed) - how much the synthesis is "faster" than realtime;
+
+We benchmarked the models on two devices using Pytorch 1.8 utils:
+
+- CPU - Intel i7-6800K CPU @ 3.40GHz;
+- GPU - 1080 Ti;
+- When measuring CPU performance, we also limited the number of threads used;
+
+**For the 16KHz models we got the following metrics:**
+
+| BatchSize | Device        | RTF   | RTS   |
+| --------- | ------------- | ----- | ----- |
+| 1         | CPU 1 thread  | 0.7   | 1.4   |
+| 1         | CPU 2 threads | 0.4   | 2.3   |
+| 1         | CPU 4 threads | 0.3   | 3.1   |
+| 4         | CPU 1 thread  | 0.5   | 2.0   |
+| 4         | CPU 2 threads | 0.3   | 3.2   |
+| 4         | CPU 4 threads | 0.2   | 4.9   |
+| ---       | -----------   | ---   | ---   |
+| 1         | GPU           | 0.06  | 16.9  |
+| 4         | GPU           | 0.02  | 51.7  |
+| 8         | GPU           | 0.01  | 79.4  |
+| 16        | GPU           | 0.008 | 122.9 |
+| 32        | GPU           | 0.006 | 161.2 |
+| ---       | -----------   | ---   | ---   |
+
+**For the 8KHz models we got the following metrics:**
+
+| BatchSize | Device        | RTF   | RTS   |
+| --------- | ------------- | ----- | ----- |
+| 1         | CPU 1 thread  | 0.5   | 1.9   |
+| 1         | CPU 2 threads | 0.3   | 3.0   |
+| 1         | CPU 4 threads | 0.2   | 4.2   |
+| 4         | CPU 1 thread  | 0.4   | 2.8   |
+| 4         | CPU 1 threads | 0.2   | 4.4   |
+| 4         | CPU 4 threads | 0.1   | 6.6   |
+| ---       | -----------   | ---   | ---   |
+| 1         | GPU           | 0.06  | 17.5  |
+| 4         | GPU           | 0.02  | 55.0  |
+| 8         | GPU           | 0.01  | 92.1  |
+| 16        | GPU           | 0.007 | 147.7 |
+| 32        | GPU           | 0.004 | 227.5 |
+| ---       | -----------   | ---   | ---   |
+
+A number of things surprised us during benchmarking:
+
+- AMD processors performed much worse;
+- The bottleneck in our case was the tacotron, not the vocoder (there is still a lot of potential to make the whole model 3-4x faster, maybe even 10x);
+- More than 4 CPU threads or batch size larger than 4 do not help;
