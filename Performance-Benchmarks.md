@@ -63,7 +63,7 @@ We are not yet decided on which speed improvements should trickle down from EE t
 | **Sizing**             | **Minimal**     | **Recommended**  |
 |------------------------|-----------------|------------------|
 | Disk                   | NVME, 256+ GB   | NVME, 256+ GB    |
-| RAM                    | 32 GB           | 32 GB            |
+| RAM                    | 16 GB           | 16 GB            |
 | CPU cores              | 8+              | 12+              |
 | Core frequency         | 3+ GHz          | 3.5+ GHz         |
 | Hyper threading        | +               | +                |
@@ -93,7 +93,7 @@ We are not yet decided on which speed improvements should trickle down from EE t
 | **Sizing**             | **Minimal**     | **Recommended**  |
 |------------------------|-----------------|------------------|
 | Disk                   | SSD, 256+ GB    | SSD, 256+ GB     |
-| RAM                    | 32 GB           | 32 GB            |
+| RAM                    | 16 GB           | 16 GB            |
 | CPU cores              | 8+              | 12+              |
 | Core frequency         | 3.5+GHz+        | 3.5+ GHz         |
 | Hyper threading        | +               | +                |
