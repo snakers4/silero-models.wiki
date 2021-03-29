@@ -1,5 +1,6 @@
 - [Model Size and Benchmarks](#model-size-and-benchmarks)
   - [STT](#stt)
+    - [Model Size](#model-size)
     - [CE Speed Benchmarks](#ce-speed-benchmarks)
     - [EE Distro Sizing and Performance](#ee-distro-sizing-and-performance)
        - [GPU Accelerated Sizing](#gpu-accelerated-sizing)
@@ -18,6 +19,15 @@ It is widely known (also confirmed by our own research) that you can get increme
 There are novel techniques that might enable packing models close to EE performance into packages as small as 10-20 MB, but for now the lowest we could achieve was about 50 MB for EE models.
 
 ## STT
+
+### Model Size
+
+It depends on a particular models, but typically we offer the following approximate models sizes (size may vary for a particular model):
+
+- `small`, 50-200 MB;
+- `xsmall`, 50-100 MB,  20-30 MB quantized;
+- `xxsmall`, 25-50 MB,  10-15 MB quantized;
+- `large`, 300-500+ MB;
 
 ### CE Speed Benchmarks
 
