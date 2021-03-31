@@ -241,5 +241,3 @@ Several conclusions can be drawn:
 - Two last conclusions hold regardless of the sampling rate, 8k having a slight advantage;
 
 You can [see for yourself](https://drive.google.com/drive/folders/1sJRRDiOkT0ecklzU940EdnSpuODBRLC5) how it sounds, both for our unique voices and for speakers from external sources (more audio for each speaker can be synthesized in the [colab notebook](https://colab.research.google.com/github/snakers4/silero-models/blob/master/examples_tts.ipynb) in our repo.
-
-If you're unfamiliar with colab notebooks or you just want a quick listen, here are some [random audios](https://soundcloud.com/alexander-veysov/sets/silero-tts-samples-00) for our voices:
