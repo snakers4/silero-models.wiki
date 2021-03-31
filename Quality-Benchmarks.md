@@ -3,13 +3,13 @@
   - [Caveats](#caveats)
     - [Overall Quality](#overall-quality)
     - [Visually Pleasing Transcriptions](#visually-pleasing-transcriptions)
-  - [Models](#models)
-    - [Latest](#latest)
-      - [EN V1](#en-v1)
-      - [EN V2](#en-v2)
-      - [DE V1](#de-v1)
-      - [ES V1](#es-v1)
-
+  - [STT Models](#stt-models)
+    - [EN V1](#en-v1)
+    - [EN V2](#en-v2)
+    - [DE V1](#de-v1)
+    - [ES V1](#es-v1)
+  - [TTS Models](#tts-models)
+    - [RU V1](#ru-v1)
 
 # 🥇 Quality Benchmarks
 
@@ -49,15 +49,13 @@ We are firm believers that technology should be embarrassingly simple to use (i.
 
 ## Models
 
-### Latest
-
 - Google was used as a main reference in terms of quality;
 - CE = Community Edition;
 - EE = Enterprise Edition;
 
 All of the below metrics are WER (word error rate).
 
-#### EN V1
+### EN V1
 
 All of these tests were run in early September 2020.
 
@@ -106,7 +104,7 @@ All of these tests were run in early September 2020.
 | en_nsc_val_manifest_part1                       | 31.7      | 24.4      | NA                   | NA                   |
 | en_nsc_val_manifest_part2                       | 67.0      | 60.9      | NA                   | NA                   |
 
-#### EN V2
+### EN V2
 
 Google tests were run in early September 2020.
 EN V2 metrics updated in early November 2020.
@@ -156,7 +154,7 @@ EN V2 metrics updated in early November 2020.
 | en_nsc_val_manifest_part1                       | 18.3      | 13.9      | NA                   | NA                   |
 | en_nsc_val_manifest_part2                       | 31.7      | 28.5      | NA                   | NA                   |
 
-#### DE V1
+### DE V1
 
 All of these tests were run in early September 2020.
 
@@ -177,7 +175,7 @@ There were several models for several regions, but with minor differences we cho
 | de_telekinect_dev_manifest    | 28.1 | 18.6 | 13.5   |
 | de_telekinect_test_manifest   | 28.3 | 19.4 | 15.7   |
 
-#### ES V1
+### ES V1
 
 All of these tests were run in early September 2020.
 
@@ -205,3 +203,43 @@ Note that most "dialect" recordings are quite clean, but pronunciation varies.
 | es_dialects_puerto_rico_val 	| 21.1 	| 14.5 	| 7.9    | 6.0                  |
 | es_dialects_venezuela_val   	| 19.2 	| 13.2 	| 8.2    | 6.4                  |
 
+## TTS Models
+
+### RU V1
+
+We decided to keep the quality assessment really simple: we generated audio from the validation subsets of our data (~200 files per speaker), shuffled them with the original recorded audios of the same speakers, and gave it to a group of 24 asessors to evaluate the sound quality on a five-point scale. For `8kHz` and `16kHz` the scores were collected separately (both for synthesized and original speech). For simplicity we had the following grades - [1, 2, 3, 4-, 4, 4+, 5-, 5] - the higher the quality the more detailed our scale is. Then, for each speaker, we simply calculated the mean.
+
+In total people scored audios `37,403` times. 12 people annotated the whole dataset. 12 other people managed to annotate from 10% to 75% of audios. For each speaker we calculated mean (standard deviation is shown in brackets). We also tried first calculating median scores for each audio and then averaging them. But this just increases the mean values without affecting the ratios, so we just used plain averages in the end. The key metric here of course is the ratio between the mean score for synthesis vs the original audio. Some users had much lower scores overall (hence high dispersion), but we decided to keep all scores as is without cleaning outliers.
+
+| Speaker       | Original   | Synthesis  | Ratio | Examples                                                                                     |
+| ------------- | ---------- | ---------- | ----- | -------------------------------------------------------------------------------------------- |
+| aidar_8khz    | 4.67 (.45) | 4.52 (.55) | 96.8% | [link](https://drive.google.com/drive/folders/1DhKQcWV_1A6gCQWyDa-6-oZACwzgKTLc?usp=sharing) |
+| baya_8khz     | 4.52 (.57) | 4.25 (.76) | 94.0% | [link](https://drive.google.com/drive/folders/1r-wovYrFw_EqZJNxI1GiVzsJ9jiyoHJZ?usp=sharing) |
+| kseniya_8khz  | 4.80 (.40) | 4.54 (.60) | 94.5% | [link](https://drive.google.com/drive/folders/1WDAq7oS6L6SPtyDQN04Iuaacak0vb4tv?usp=sharing) |
+| aidar_16khz   | 4.72 (.43) | 4.53 (.55) | 95.9% | [link](https://drive.google.com/drive/folders/13hzbcGFziUFEA1VTXKn6k_8A_Xi_76ef?usp=sharing) |
+| baya_16khz    | 4.59 (.55) | 4.18 (.76) | 91.1% | [link](https://drive.google.com/drive/folders/1plOps32g62WZiT7iCe677LQhF0-w66q4?usp=sharing) |
+| kseniya_16khz | 4.84 (.37) | 4.54 (.59) | 93.9% | [link](https://drive.google.com/drive/folders/1DOUw7Z2mr0YrWulcD286v9pZz2qbHZ4W?usp=sharing) |
+
+We asked our asessors to rate the "naturalness of the speech" (not the audio quality). Nevertheless we were surprised that based on anecdotes people cannot tell 8 kHz from 16 kHz on their everyday devices (which is also confirmed by metrics). Baya has the lowest absolute and relative scores. Kseniya has the highest absolute scores, Aidar has the highest relative scores. Baya also has higher score dispersion.
+
+Manually inspecting audios with high score dispersion reveals several patterns. Speaker errors, tacotron errors (pauses), proper names and hard-to-read words are the most common causes. Of course 75% of such differences are in synthesized audios and sampling rate does not seem to affect it.
+
+We tried to rate "naturalness". But it is only natural to try estimating "unnaturalness" or "robotness" as well. It can be measured by asking people to choose between to audios. But we went one step beyond and essentially applied a double blind test. We asked our asessors to rate the same audio 4 times in random order - original and synthesis with different sampling rates. For asessors who annotated the whole dataset we calculated the following table:
+
+| Comparison                 | Worse | Same | Better |
+| -------------------------- | ----- | ---- | ------ |
+| 16k vs 8k, original        | 957   | 4811 | 1512   |
+| 16k vs 8k, synthesis       | 1668  | 4061 | 1551   |
+| Original vs synthesis, 8k  | 816   | 3697 | 2767   |
+| Original vs synthesis, 16k | 674   | 3462 | 3144   |
+
+Several conclusions can be drawn:
+
+- In 66% of cases people cannot hear difference between 8k и 16k;
+- In synthesis 8k helps to hide some errors;
+- In about 60% of cases synthesis is same or better than the original;
+- Two last conclusions hold regardless of the sampling rate, 8k having a slight advantage;
+
+You can [see for yourself](https://drive.google.com/drive/folders/1sJRRDiOkT0ecklzU940EdnSpuODBRLC5) how it sounds, both for our unique voices and for speakers from external sources (more audio for each speaker can be synthesized in the [colab notebook](https://colab.research.google.com/github/snakers4/silero-models/blob/master/examples_tts.ipynb) in our repo.
+
+If you're unfamiliar with colab notebooks or you just want a quick listen, here are some [random audios](https://soundcloud.com/alexander-veysov/sets/silero-tts-samples-00) for our voices:
