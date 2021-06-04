@@ -7,6 +7,7 @@
     - [EN V1](#en-v1)
     - [EN V2](#en-v2)
     - [EN V3](#en-v3)
+    - [EN V4_0](#en-v4_0)
     - [DE V1](#de-v1)
     - [ES V1](#es-v1)
   - [TTS Models](#tts-models)
