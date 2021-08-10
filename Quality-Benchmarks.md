@@ -9,6 +9,7 @@
     - [EN V3](#en-v3)
     - [EN V4_0](#en-v4_0)
     - [DE V1](#de-v1)
+    - [DE V3](#de-v3)
     - [ES V1](#es-v1)
   - [TTS Models](#tts-models)
     - [RU V1](#ru-v1)
