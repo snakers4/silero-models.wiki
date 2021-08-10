@@ -397,6 +397,24 @@ There were several models for several regions, but with minor differences we cho
 | de_telekinect_dev_manifest    | 28.1 | 18.6 | 13.5   |
 | de_telekinect_test_manifest   | 28.3 | 19.4 | 15.7   |
 
+### DE V3
+
+All of these tests were run in early September 2020.
+
+At the moment of this test, there was no premium model available for Google.
+There were several models for several regions, but with minor differences we chose the default German model.
+
+| Dataset                       | CE   | EE   | Google |
+|-------------------------------|------|------|--------|
+| **Narration**                 |      |      |        |
+| de_voxforge_manifest_val      | 7.4  | 5.2  | 5.9    |
+|                               |      |      |        |
+| **In the wild**               |      |      |        |
+| de_common_voice_test_manifest | 21.0 | 14.3 | 16.1   |
+| de_common_voice_val_manifest  | 18.8 | 12.5 | 14.0   |
+| de_telekinect_dev_manifest    | 16.6 | 11.6 | 13.5   |
+| de_telekinect_test_manifest   | 17.3 | 12.1 | 15.7   |
+
 ### ES V1
 
 All of these tests were run in early September 2020.
