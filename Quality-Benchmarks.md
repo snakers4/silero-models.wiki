@@ -407,8 +407,16 @@ There were several models for several regions, but with minor differences we cho
 
 | Dataset                       | CE   | EE   | Google |
 |-------------------------------|------|------|--------|
+| **Books**                     |      |      |        |
+| de_mls_test                   | 19.5 | 15.0 | N/A    |
+| de_mls_val                    | 16.6 | 12.7 | N/A    |
+|                               |      |      |        |
 | **Narration**                 |      |      |        |
 | de_voxforge_manifest_val      | 7.4  | 5.2  | 5.9    |
+|                               |      |      |        |
+| **Public speech**             |      |      |        |
+| de_voxpopuli_dev              | 27.0 | 24.6 | N/A    |
+| de_voxpopuli_test             | 25.0 | 22.8  | N/A    |
 |                               |      |      |        |
 | **In the wild**               |      |      |        |
 | de_common_voice_test_manifest | 21.0 | 14.3 | 16.1   |
