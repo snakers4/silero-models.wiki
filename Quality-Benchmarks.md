@@ -569,7 +569,7 @@ There were several models for several regions, but with minor differences we cho
 
 ### DE V4
 
-All of these tests were run in early September 2020.
+Google tests were run in early September 2020.
 
 At the moment of this test, there was no premium model available for Google.
 There were several models for several regions, but with minor differences we chose the default German model.
