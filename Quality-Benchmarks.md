@@ -11,6 +11,7 @@
     - [EN V5_0](#en-v5_0)
     - [DE V1](#de-v1)
     - [DE V3](#de-v3)
+    - [DE V4](#de-v4)
     - [ES V1](#es-v1)
   - [TTS Models](#tts-models)
     - [RU V1](#ru-v1)
@@ -531,6 +532,33 @@ There were several models for several regions, but with minor differences we cho
 | de_common_voice_val_manifest  | 18.8 | 12.5 | 14.0   |
 | de_telekinect_dev_manifest    | 16.6 | 11.6 | 13.5   |
 | de_telekinect_test_manifest   | 17.3 | 12.1 | 15.7   |
+
+
+### DE V4
+
+All of these tests were run in early September 2020.
+
+At the moment of this test, there was no premium model available for Google.
+There were several models for several regions, but with minor differences we chose the default German model.
+
+| Dataset                 | CE   | EE   | Google |
+| ----------------------- | ---- | ---- | ------ |
+| **Books**               |      |      |        |
+| de\_mls\_test           | 16.3 | 12.8 | N/A    |
+| de\_mls\_val            | 13.3 | 10.5 | N/A    |
+|                         |      |      |        |
+| **Narration**           |      |      |        |
+| de\_voxforge\_val       | 5.8  | 4.4  | 5.9    |
+|                         |      |      |        |
+| **Public speech**       |      |      |        |
+| de\_voxpopuli\_dev      | 26.3 | 23.8 | N/A    |
+| de\_voxpopuli\_test     | 24   | 21.6 | N/A    |
+|                         |      |      |        |
+| **In the wild**         |      |      |        |
+| de\_common\_voice\_test | 20.6 | 14.1 | 16.1   |
+| de\_common\_voice\_val  | 18.4 | 12.3 | 14     |
+| de\_telekinect\_dev     | 16.2 | 11.3 | 13.5   |
+| de\_telekinect\_test    | 16.4 | 12   | 15.7   |
 
 ### ES V1
 
