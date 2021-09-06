@@ -4,6 +4,7 @@
     - [Overall Quality](#overall-quality)
     - [Visually Pleasing Transcriptions](#visually-pleasing-transcriptions)
   - [STT Models](#stt-models)
+    - [EN Version Comparison](#English-Version-Comparison)
     - [EN V1](#en-v1)
     - [EN V2](#en-v2)
     - [EN V3](#en-v3)
@@ -59,6 +60,40 @@ We are firm believers that technology should be embarrassingly simple to use (i.
 - EE = Enterprise Edition;
 
 All of the below metrics are WER (word error rate).
+
+### English Version Comparison
+
+**Simple Version Comparison Table**
+
+|                          | V1   | V2   | V3   | V4   | V5   |
+| ------------------------ | ---- | ---- | ---- | ---- | ---- |
+| **AudioBooks**               |      |      |      |      |      |
+| lj                       |      |      | 6.6  | 6.6  | 5.9  |
+| librispeech\_test\_clean | 8.6  | 8.7  | 7.4  | 6.8  | 6.1  |
+| librispeech\_val         | 14.4 | 14.5 | 11.9 | 11.7 | 10.3 |
+| librispeech\_test\_other | 20.6 | 20.6 | 17.9 | 17.5 | 15.7 |
+| mls\_test                |      |      | 22   | 20.6 | 17.9 |
+| mls\_dev                 |      |      | 19.7 | 18.7 | 16.1 |
+|                          |      |      |      |      |      |
+| **Lecture / speech**         |      |      |      |      |      |
+| multi\_ted\_test\_he     | 16.6 | 15   | 15.8 | 12.2 | 10.3 |
+| multi\_ted\_test\_common | 21.2 | 20.7 | 21.5 | 17.4 | 16.1 |
+| multi\_ted\_val          | 23.5 | 22.9 | 23.9 | 20.4 | 18.8 |
+| voxpopuli\_dev           |      |      | 25   | 21.2 | 17.2 |
+| voxpopuli\_test          |      |      | 26.4 | 22.6 | 17.9 |
+|                          |      |      |      |      |      |
+| **Finance**                  |      |      |      |      |      |
+| kensho                   |      |      | 10   | 6.5  | 5.9  |
+|                          |      |      |      |      |      |
+| **In the wild**              |      |      |      |      |      |
+| common\_voice\_val       | 27.5 | 27.1 | 25.3 | 21.6 | 20.2 |
+| common\_voice\_test      | 32.6 | 32.1 | 30.1 | 26.4 | 24.6 |
+|                          |      |      |      |      |      |
+| **VOIP / calls**             |      |      |      |      |      |
+| voip\_test               |      |      | 21.2 | 21.2 | 18.3 |
+|                          |      |      |      |      |      |
+| **Dialects**                 |      |      |      |      |      |
+| Среднее из UK dialects   | 20.6 | 20.1 | 17.6 | 14.7 | 14   |
 
 ### EN V1
 
