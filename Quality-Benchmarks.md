@@ -8,8 +8,8 @@
     - [EN V1](#en-v1)
     - [EN V2](#en-v2)
     - [EN V3](#en-v3)
-    - [EN V4_0](#en-v4_0)
-    - [EN V5_0](#en-v5_0)
+    - [EN V4](#en-v4)
+    - [EN V5](#en-v5)
     - [DE V1](#de-v1)
     - [DE V3](#de-v3)
     - [DE V4](#de-v4)
@@ -311,10 +311,10 @@ EN V3 metrics updated in April 2021.
 | voices_rm4_ceo_none_lav_manifest    | 56.3     | 50.7   | 46.9    | 43.7   | 41.3   | 42.9    | 52.5    |
 | voices_rm3_far_none_stu_manifest    | 80.9     | 78.0   | 74.2    | 71.5   | 70.0   | 68.8    | 81.6    |
 
-### EN V4_0
+### EN V4
 
 Google tests were run in early September 2020.
-EN V4_0 metrics updated in June 2021.
+EN V4 metrics updated in June 2021.
 
 | Dataset                             | Silero   | Silero | Silero  | Silero | Silero | Google  | Google  |
 |-------------------------------------|----------|--------|---------|--------|--------|---------|---------|
@@ -415,10 +415,10 @@ EN V4_0 metrics updated in June 2021.
 | voices_rm3_far_none_stu             |          |        |         |        | 69.3   | 68.8    | 81.6    |
 
 
-### EN V5_0
+### EN V5
 
 Google tests were run in early September 2020.
-EN V5_0 metrics updated in September 2021.
+EN V5 metrics updated in September 2021.
 
 | Dataset                                 | Silero    | Silero | Silero   | Silero | Silero | Google  | Google  |
 | --------------------------------------- | --------- | ------ | -------- | ------ | ------ | ------- | ------- |
