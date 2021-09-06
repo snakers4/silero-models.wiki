@@ -63,37 +63,38 @@ All of the below metrics are WER (word error rate).
 
 ### English Version Comparison
 
-**Simple Version Comparison Table**
+**Simple WER Version Comparison Table**
 
 |                          | V1   | V2   | V3   | V4   | V5   |
 | ------------------------ | ---- | ---- | ---- | ---- | ---- |
 | **AudioBooks**               |      |      |      |      |      |
-| lj                       |      |      | 6.6  | 6.6  | 5.9  |
-| librispeech\_test\_clean | 8.6  | 8.7  | 7.4  | 6.8  | 6.1  |
-| librispeech\_val         | 14.4 | 14.5 | 11.9 | 11.7 | 10.3 |
-| librispeech\_test\_other | 20.6 | 20.6 | 17.9 | 17.5 | 15.7 |
-| mls\_test                |      |      | 22   | 20.6 | 17.9 |
-| mls\_dev                 |      |      | 19.7 | 18.7 | 16.1 |
+| lj                       |      |      | 5.4  | 5.6  | 5.1  |
+| librispeech\_test\_clean | 6.9  | 6.9  | 5.9  | 6.1  | 5.5  |
+| librispeech\_val         | 11.5 | 11.7 | 9.7  | 10   | 8.8  |
+| librispeech\_test\_other | 17.1 | 17.4 | 15.1 | 15.2 | 13.5 |
+| mls\_test                |      |      | 17.9 | 17.1 | 14.8 |
+| mls\_dev                 |      |      | 15.8 | 15.3 | 13.3 |
 |                          |      |      |      |      |      |
 | **Lecture / speech**         |      |      |      |      |      |
-| multi\_ted\_test\_he     | 16.6 | 15   | 15.8 | 12.2 | 10.3 |
-| multi\_ted\_test\_common | 21.2 | 20.7 | 21.5 | 17.4 | 16.1 |
-| multi\_ted\_val          | 23.5 | 22.9 | 23.9 | 20.4 | 18.8 |
-| voxpopuli\_dev           |      |      | 25   | 21.2 | 17.2 |
-| voxpopuli\_test          |      |      | 26.4 | 22.6 | 17.9 |
+| multi\_ted\_test\_he     | 12   | 11.5 | 12.1 | 10.2 | 8.4  |
+| multi\_ted\_test\_common | 17.6 | 17.3 | 18.3 | 15.5 | 14   |
+| multi\_ted\_val          | 20   | 19.9 | 21   | 18.4 | 16.9 |
+| voxpopuli\_dev           |      |      | 20.8 | 19.4 | 16   |
+| voxpopuli\_test          |      |      | 21.4 | 20.5 | 16.4 |
 |                          |      |      |      |      |      |
 | **Finance**                  |      |      |      |      |      |
-| kensho                   |      |      | 10   | 6.5  | 5.9  |
+| kensho                   |      |      | 8.1  | 5.9  | 4.3  |
 |                          |      |      |      |      |      |
 | **In the wild**              |      |      |      |      |      |
-| common\_voice\_val       | 27.5 | 27.1 | 25.3 | 21.6 | 20.2 |
-| common\_voice\_test      | 32.6 | 32.1 | 30.1 | 26.4 | 24.6 |
+| common\_voice\_val       | 20.6 | 20.3 | 18.5 | 15.8 | 15   |
+| common\_voice\_test      | 25.5 | 25.3 | 23.3 | 20.3 | 19.2 |
+| gigaspeech               |      |      |      |      | 20.7 |
 |                          |      |      |      |      |      |
 | **VOIP / calls**             |      |      |      |      |      |
-| voip\_test               |      |      | 21.2 | 21.2 | 18.3 |
+| voip\_test               |      |      | 21   | 18.7 | 18.3 |
 |                          |      |      |      |      |      |
 | **Dialects**                 |      |      |      |      |      |
-| Среднее из UK dialects   | 20.6 | 20.1 | 17.6 | 14.7 | 14   |
+| UK dialects mean         | 14.6 | 14.6 | 12.6 | 10.9 | 10.4 |
 
 ### EN V1
 
