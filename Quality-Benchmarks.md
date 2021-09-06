@@ -389,42 +389,41 @@ EN V5_0 metrics updated in September 2021.
 | --------------------------------------- | --------- | ------ | -------- | ------ | ------ | ------- | ------- |
 |                                         | xsmall\_q | xsmall | small\_q | small  | large  | Video   | Phone   |
 |                                         | CE        | CE     | CE       | CE     | CE     | Premium | Premium |
-| **AudioBooks / narration**              |           |        |          |        |        |         |         |
+| **AudioBooks / narration**                  |           |        |          |        |        |         |         |
 | lj                                      |           |        | 9.2      | 8.4    | 5.9    |         |         |
-| librispeech\_test\_clean                |           |        | 30.5     | 28.6   | 22.4   | 7.8     | 8.7     |
+| librispeech\_test\_clean                |           |        | 11.6     | 10.2   | 6.1    | 7.8     | 8.7     |
 | librispeech\_val                        |           |        | 17.7     | 15.9   | 10.3   | 11.3    | 13.1    |
 | librispeech\_test\_other                |           |        | 24       | 22.2   | 15.7   | 16.2    | 19.1    |
 | aru                                     |           |        | 17.8     | 15.4   | 9.3    | 16.2    | 19.1    |
 | mls\_test                               |           |        | 26.2     | 23.9   | 17.9   |         |         |
 | mls\_dev                                |           |        | 23.9     | 21.8   | 16.1   |         |         |
-| **Lecture / speech**                    |           |        |          |        |        |         |         |
+| **Lecture / speech**                        |           |        |          |        |        |         |         |
 | multi\_ted\_test\_he                    |           |        | 18.3     | 16.7   | 10.3   | 15.3    | 14.1    |
 | multi\_ted\_test\_common                |           |        | 25.4     | 23.2   | 16.1   | 16.9    | 16      |
 | multi\_ted\_val                         |           |        | 27.2     | 25.5   | 18.8   | 22.7    | 20.8    |
 | voxpopuli\_dev                          |           |        | 22.8     | 21.4   | 17.2   |         |         |
 | voxpopuli\_test                         |           |        | 23.3     | 22.3   | 17.9   |         |         |
-| **Finance**                             |           |        |          |        |        |         |         |
-| kensho                                  |           |        | 30.5     | 28.6   | 22.4   |         |         |
-| **In the wild**                         |           |        |          |        |        |         |         |
+| **Finance**                                 |           |        |          |        |        |         |         |
+| kensho                                  |           |        | 10.5     | 9.3    | 4.7    |         |         |
+| **In the wild**                             |           |        |          |        |        |         |         |
 | common\_voice\_val                      |           |        | 28.5     | 26.3   | 20.2   | 20.8    | 20.8    |
 | common\_voice\_test                     |           |        | 33.2     | 30.9   | 24.6   | 22.2    | 24      |
-| gigaspeech_test                         |           |        | 30.5     | 28.6   | 22.4   |         |         |
-| **VOIP / calls**                        |           |        |          |        |        |         |         |
+| gigaspeech\_test                        |           |        | 30.5     | 28.6   | 22.4   |         |         |
+| **VOIP / calls**                            |           |        |          |        |        |         |         |
 | voip\_test                              |           |        | 19.4     | 19.5   | 18.3   | 19.7    | 18.3    |
-| **Dialects**                            |           |        |          |        |        |         |         |
+| **Dialects**                                |           |        |          |        |        |         |         |
 | uk\_dialects\_midlands\_english\_female |           |        | 19.3     | 17.2   | 9.1    | 9.6     | 8.4     |
-| uk\_dialects\_southern\_english\_female |           |        | 23       | 21     | 14.5   | 10.8    | 9.3     |
+| uk\_dialects\_southern\_english\_female |           |        | 19.6     | 17.5   | 11.2   | 10.8    | 9.3     |
 | uk\_dialects\_welsh\_english\_female    |           |        | 18.7     | 16.6   | 11.9   | 20.5    | 10.5    |
 | uk\_dialects\_southern\_english\_male   |           |        | 20.2     | 18.5   | 11.7   | 11.5    | 10.6    |
 | uk\_dialects\_welsh\_english\_male      |           |        | 20.6     | 18.9   | 13.4   |         | 12.1    |
-| uk\_dialects\_northern\_english\_male   |           |        | 24.4     | 22.3   | 15.7   | 15.5    | 11.7    |
+| uk\_dialects\_northern\_english\_male   |           |        | 23.7     | 21.1   | 12.9   | 15.5    | 11.7    |
 | uk\_dialects\_scottish\_english\_male   |           |        | 23       | 21     | 14.5   | 10      | 11.3    |
 | uk\_dialects\_midlands\_english\_male   |           |        | 24.6     | 23.2   | 13.1   | 11.8    | 10.3    |
 | uk\_dialects\_northern\_english\_female |           |        | 24.4     | 22.3   | 15.7   | 15      | 12.7    |
-| uk\_dialects\_scottish\_english\_female |           |        | 24.4     | 22.3   | 15.7   | 13.5    | 12.6    |
+| uk\_dialects\_scottish\_english\_female |           |        | 23.5     | 21.7   | 15.2   | 13.5    | 12.6    |
 | uk\_dialects\_irish\_english\_male      |           |        | 35.6     | 33.6   | 25.3   | 25.5    | 21.9    |
-| nptel_pure                              |           |        |          |        |        |         |         |
-| **Far-field / very noisy**              |           |        |          |        |        |         |         |
+| **Far-field / very noisy**                  |           |        |          |        |        |         |         |
 | voices\_rm2\_clo\_none\_stu             |           |        | 20.7     | 18.2   | 11.5   | 21.5    | 27      |
 | voices\_rm2\_far\_none\_lav             |           |        | 34       | 30.7   | 22     | 27.5    | 42.3    |
 | voices\_rm4\_far\_none\_stu             |           |        | 37.9     | 34.3   | 26     | 43.2    | 43.2    |
@@ -440,42 +439,41 @@ EN V5_0 metrics updated in September 2021.
 | --------------------------------------- | --------- | ------ | -------- | ------ | ------ | ------- | ------- |
 |                                         | xsmall\_q | xsmall | small\_q | small  | large  | Video   | Phone   |
 |                                         | EE        | EE     | EE       | EE     | EE     | Premium | Premium |
-| **AudioBooks / narration**              |           |        |          |        |        |         |         |
+| **AudioBooks / narration**                  |           |        |          |        |        |         |         |
 | lj                                      |           |        | 6.1      | 5.8    | 5.1    |         |         |
-| librispeech\_test\_clean                |           |        | 26.2     | 24.5   | 20.7   | 7.8     | 8.7     |
+| librispeech\_test\_clean                |           |        | 8.3      | 7.5    | 5.5    | 7.8     | 8.7     |
 | librispeech\_val                        |           |        | 12.8     | 11.9   | 8.8    | 11.3    | 13.1    |
 | librispeech\_test\_other                |           |        | 18.6     | 17.3   | 13.5   | 16.2    | 19.1    |
 | aru                                     |           |        | 11.6     | 10.3   | 7      | 16.2    | 19.1    |
 | mls\_test                               |           |        | 20.1     | 18.5   | 14.8   |         |         |
 | mls\_dev                                |           |        | 18       | 16.6   | 13.3   |         |         |
-| **Lecture / speech**                    |           |        |          |        |        |         |         |
+| **Lecture / speech**                        |           |        |          |        |        |         |         |
 | multi\_ted\_test\_he                    |           |        | 12.9     | 11.9   | 8.4    | 15.3    | 14.1    |
 | multi\_ted\_test\_common                |           |        | 20.2     | 18.6   | 14     | 16.9    | 16      |
 | multi\_ted\_val                         |           |        | 22.4     | 21.1   | 16.9   | 22.7    | 20.8    |
 | voxpopuli\_dev                          |           |        | 18.6     | 17.9   | 16     |         |         |
 | voxpopuli\_test                         |           |        | 18.9     | 18.3   | 16.4   |         |         |
-| **Finance**                             |           |        |          |        |        |         |         |
-| kensho                                  |           |        | 26.2     | 24.5   | 20.7   |         |         |
-| **In the wild**                         |           |        |          |        |        |         |         |
+| **Finance**                                 |           |        |          |        |        |         |         |
+| kensho                                  |           |        | 7.5      | 6.7    | 4.3    |         |         |
+| **In the wild**                             |           |        |          |        |        |         |         |
 | common\_voice\_val                      |           |        | 19.9     | 18.5   | 15     | 20.8    | 20.8    |
 | common\_voice\_test                     |           |        | 24.4     | 22.9   | 19.2   | 22.2    | 24      |
-| gigaspeech_test                         |           |        | 26.2     | 24.5   | 20.7   |         |         |
-| **VOIP / calls**                        |           |        |          |        |        |         |         |
+| gigaspeech\_test                        |           |        | 26.2     | 24.5   | 20.7   |         |         |
+| **VOIP / calls**                            |           |        |          |        |        |         |         |
 | voip\_test                              |           |        | 18.7     | 20.2   | 18.3   | 19.7    | 18.3    |
-| **Dialects**                            |           |        |          |        |        |         |         |
+| **Dialects**                                |           |        |          |        |        |         |         |
 | uk\_dialects\_midlands\_english\_female |           |        | 11.9     | 10.8   | 6.8    | 9.6     | 8.4     |
-| uk\_dialects\_southern\_english\_female |           |        | 14.9     | 13.8   | 10.6   | 10.8    | 9.3     |
+| uk\_dialects\_southern\_english\_female |           |        | 12.4     | 11.2   | 8      | 10.8    | 9.3     |
 | uk\_dialects\_welsh\_english\_female    |           |        | 12.5     | 11.3   | 8.7    | 20.5    | 10.5    |
 | uk\_dialects\_southern\_english\_male   |           |        | 13.3     | 12.2   | 8.6    | 11.5    | 10.6    |
 | uk\_dialects\_welsh\_english\_male      |           |        | 13.8     | 12.9   | 10.1   |         | 12.1    |
-| uk\_dialects\_northern\_english\_male   |           |        | 15.9     | 14.9   | 11.2   | 15.5    | 11.7    |
+| uk\_dialects\_northern\_english\_male   |           |        | 14.9     | 13.8   | 9.6    | 15.5    | 11.7    |
 | uk\_dialects\_scottish\_english\_male   |           |        | 14.9     | 13.8   | 10.6   | 10      | 11.3    |
 | uk\_dialects\_midlands\_english\_male   |           |        | 15.5     | 14.5   | 9.2    | 11.8    | 10.3    |
 | uk\_dialects\_northern\_english\_female |           |        | 15.9     | 14.9   | 11.2   | 15      | 12.7    |
-| uk\_dialects\_scottish\_english\_female |           |        | 15.9     | 14.9   | 11.2   | 13.5    | 12.6    |
+| uk\_dialects\_scottish\_english\_female |           |        | 15.5     | 14.5   | 11.3   | 13.5    | 12.6    |
 | uk\_dialects\_irish\_english\_male      |           |        | 26.5     | 25.1   | 20.3   | 25.5    | 21.9    |
-| nptel_pure                              |           |        |          |        |        |         |         |
-| **Far-field / very noisy**              |           |        |          |        |        |         |         |
+| **Far-field / very noisy**                  |           |        |          |        |        |         |         |
 | voices\_rm2\_clo\_none\_stu             |           |        | 15       | 13.4   | 9.3    | 21.5    | 27      |
 | voices\_rm2\_far\_none\_lav             |           |        | 27.4     | 24.7   | 18.6   | 27.5    | 42.3    |
 | voices\_rm4\_far\_none\_stu             |           |        | 31.3     | 28.4   | 22.5   | 43.2    | 43.2    |
