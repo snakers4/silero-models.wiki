@@ -422,7 +422,7 @@ EN V5 metrics updated in September 2021.
 
 | Dataset                                 | Silero    | Silero | Silero   | Silero | Silero | Google  | Google  |
 | --------------------------------------- | --------- | ------ | -------- | ------ | ------ | ------- | ------- |
-|                                         | xsmall\_q | xsmall | small\_q | small  | large  | Video   | Phone   |
+|                                         | xsmall\_q | xsmall | small\_q | small  | xlarge  | Video   | Phone   |
 |                                         | CE        | CE     | CE       | CE     | CE     | Premium | Premium |
 | **AudioBooks / narration**                  |           |        |          |        |        |         |         |
 | lj                                      |           |        | 9.2      | 8.4    | 5.9    |         |         |
@@ -472,7 +472,7 @@ EN V5 metrics updated in September 2021.
 
 | Dataset                                 | Silero    | Silero | Silero   | Silero | Silero | Google  | Google  |
 | --------------------------------------- | --------- | ------ | -------- | ------ | ------ | ------- | ------- |
-|                                         | xsmall\_q | xsmall | small\_q | small  | large  | Video   | Phone   |
+|                                         | xsmall\_q | xsmall | small\_q | small  | xlarge  | Video   | Phone   |
 |                                         | EE        | EE     | EE       | EE     | EE     | Premium | Premium |
 | **AudioBooks / narration**                  |           |        |          |        |        |         |         |
 | lj                                      |           |        | 6.1      | 5.8    | 5.1    |         |         |
