@@ -16,6 +16,8 @@
     - [ES V1](#es-v1)
   - [TTS Models](#tts-models)
     - [RU V1](#ru-v1)
+  - [TE Models](#te-models)
+    - [EN DE RU ES V1](#en-de-ru-es-v1)
 
 # 🥇 Quality Benchmarks
 
@@ -660,3 +662,133 @@ Several conclusions can be drawn:
 - Two last conclusions hold regardless of the sampling rate, 8k having a slight advantage;
 
 You can [see for yourself](https://drive.google.com/drive/folders/1sJRRDiOkT0ecklzU940EdnSpuODBRLC5) how it sounds, both for our unique voices and for speakers from external sources (more audio for each speaker can be synthesized in the [colab notebook](https://colab.research.google.com/github/snakers4/silero-models/blob/master/examples_tts.ipynb) in our repo.
+
+## TE Models
+
+### EN DE RU ES V1
+
+Contrary to the popular trends we aim to provide as detailed, informative and honest metrics as possible. In this particular case, we used the following datasets for validation:
+
+- Validation subsets of our private text corpora (5,000 sentences per language);
+- Audiobooks, we use the [caito](http://www.caito.de/2019/01/the-m-ailabs-speech-dataset/) dataset, which has texts in all the languages the model was trained on (20,000 random sentences for each language);
+
+We use the following metrics:
+
+- WER (word error rate) as a percentage: separately calculated for repunctuation `WER_p` (both sentences are transformed to lowercase) and for recapitalization `WER_c` (here we throw out all punctuation marks);
+- Precision / recall / F1 to check the quality of classification (i) between the space and the punctuation marks mentioned above `.,-!?-`, and (ii) for the restoration of capital letters - between classes *a token of lowercase letters* / *a token starts with a capital* / *a token of all caps*. Also we provide confusion matrices for visualization;
+
+## Results
+
+For the correct and informative metrics calculation, the following transformations were applied to the texts beforehand:
+
+- Punctuation characters other than `.,-!?-` were removed;
+- Punctuation at the beginning of a sentence was removed;
+- In case of multiple consecutive punctuation marks we keep only the first one;
+- For Spanish `¿¡` were discarded from the model predictions, because they aren't in the texts of the books, but in general the model places them as well;
+
+### WER
+
+`WER_p` / `WER_c` are specified in the cells below. The baseline metrics are calculated for a naive algorithm that starts the sentence with a capital letter and ends it with a full stop.
+
+**Domain - validation data:**
+
+|          |         |         | Languages |        |
+| -------- | ------- | ------- | --------- | ------ |
+|          | en      | de      | ru        | es     |
+| baseline | 20 / 26 | 13 / 36 | 18 / 17   | 8 / 13 |
+| model    | 8 / 8   | 7 / 7   | 13 / 6    | 6 / 5  |
+
+**Domain - books:**
+
+|          |         |         | Languages |        |
+| -------- | ------- | ------- | --------- | ------ |
+|          | en      | de      | ru        | es     |
+| baseline | 14 / 13 | 13 / 22 | 20 / 11   | 14 / 7 |
+| model    | 14 / 8  | 11 / 6  | 21 / 7    | 13 / 6 |
+
+### Precision / Recall / F1
+
+**Domain - validation data:**
+
+| Metric    | ' '  | .    | ,    | -    | !    | ?    | —   |
+| --------- | ---- | ---- | ---- | ---- | ---- | ---- | --- |
+|           |      |      | en   |      |      |      |     |
+| precision | 0.98 | 0.97 | 0.78 | 0.91 | 0.80 | 0.89 | nan |
+| recall    | 0.99 | 0.98 | 0.64 | 0.75 | 0.67 | 0.78 | nan |
+| f1        | 0.98 | 0.98 | 0.71 | 0.82 | 0.73 | 0.84 | nan |
+|           |      |      | de   |      |      |      |     |
+| precision | 0.98 | 0.98 | 0.86 | 0.81 | 0.74 | 0.90 | nan |
+| recall    | 0.99 | 0.99 | 0.68 | 0.60 | 0.70 | 0.71 | nan |
+| f1        | 0.99 | 0.98 | 0.76 | 0.69 | 0.72 | 0.79 | nan |
+|           |      |      | ru   |      |      |      |     |
+| precision | 0.98 | 0.97 | 0.80 | 0.90 | 0.80 | 0.84 | 0   |
+| recall    | 0.98 | 0.99 | 0.74 | 0.70 | 0.58 | 0.78 | nan |
+| f1        | 0.98 | 0.98 | 0.77 | 0.78 | 0.67 | 0.81 | nan |
+|           |      |      | es   |      |      |      |     |
+| precision | 0.98 | 0.96 | 0.70 | 0.74 | 0.85 | 0.83 | 0   |
+| recall    | 0.99 | 0.98 | 0.60 | 0.29 | 0.60 | 0.70 | nan |
+| f1        | 0.98 | 0.98 | 0.64 | 0.42 | 0.70 | 0.76 | nan |
+
+
+| Metric    | a    | A    | AAA  |
+| --------- | ---- | ---- | ---- |
+|           |      | en   |      |
+| precision | 0.98 | 0.94 | 0.97 |
+| recall    | 0.99 | 0.91 | 0.70 |
+| f1        | 0.98 | 0.92 | 0.81 |
+|           |      | de   |      |
+| precision | 0.99 | 0.98 | 0.89 |
+| recall    | 0.99 | 0.98 | 0.53 |
+| f1        | 0.99 | 0.98 | 0.66 |
+|           |      | ru   |      |
+| precision | 0.99 | 0.96 | 0.99 |
+| recall    | 0.99 | 0.92 | 0.99 |
+| f1        | 0.99 | 0.94 | 0.99 |
+|           |      | es   |      |
+| precision | 0.99 | 0.95 | 0.98 |
+| recall    | 0.99 | 0.90 | 0.82 |
+| f1        | 0.99 | 0.92 | 0.89 |
+
+
+**Domain - books:**
+
+| Metric    | ' '  | .    | ,    | -    | !    | ?    | —   |
+| --------- | ---- | ---- | ---- | ---- | ---- | ---- | --- |
+|           |      |      | en   |      |      |      |     |
+| precision | 0.96 | 0.80 | 0.59 | 0.82 | 0.23 | 0.39 | nan |
+| recall    | 0.99 | 0.73 | 0.23 | 0.13 | 0.58 | 0.85 | 0   |
+| f1        | 0.97 | 0.77 | 0.33 | 0.22 | 0.33 | 0.53 | nan |
+|           |      |      | de   |      |      |      |     |
+| precision | 0.97 | 0.75 | 0.80 | 0.55 | 0.21 | 0.41 | nan |
+| recall    | 0.99 | 0.71 | 0.49 | 0.35 | 0.58 | 0.67 | 0   |
+| f1        | 0.98 | 0.73 | 0.61 | 0.43 | 0.30 | 0.51 | nan |
+|           |      |      | ru   |      |      |      |     |
+| precision | 0.97 | 0.77 | 0.69 | 0.90 | 0.17 | 0.49 | 0   |
+| recall    | 0.98 | 0.60 | 0.55 | 0.61 | 0.68 | 0.75 | nan |
+| f1        | 0.98 | 0.68 | 0.61 | 0.72 | 0.28 | 0.60 | nan |
+|           |      |      | es   |      |      |      |     |
+| precision | 0.96 | 0.57 | 0.59 | 0.96 | 0.30 | 0.24 | nan |
+| recall    | 0.98 | 0.70 | 0.29 | 0.02 | 0.40 | 0.68 | 0   |
+| f1        | 0.97 | 0.63 | 0.38 | 0.04 | 0.34 | 0.36 | nan |
+
+
+| Metric    | a    | A    | AAA  |
+| --------- | ---- | ---- | ---- |
+|           |      | en   |      |
+| precision | 0.99 | 0.80 | 0.94 |
+| recall    | 0.98 | 0.89 | 0.95 |
+| f1        | 0.98 | 0.85 | 0.94 |
+|           |      | de   |      |
+| precision | 0.99 | 0.90 | 0.77 |
+| recall    | 0.98 | 0.94 | 0.62 |
+| f1        | 0.98 | 0.92 | 0.70 |
+|           |      | ru   |      |
+| precision | 0.99 | 0.81 | 0.82 |
+| recall    | 0.99 | 0.87 | 0.96 |
+| f1        | 0.99 | 0.84 | 0.89 |
+|           |      | es   |      |
+| precision | 0.99 | 0.71 | 0.45 |
+| recall    | 0.98 | 0.82 | 0.91 |
+| f1        | 0.98 | 0.76 | 0.60 |
+
+As one can see from the spreadsheets - even for Russian, the hyphen values remained empty, because the model suggested not to put it down at all on the data used for calculating metrics, or to replace the hyphen with some other symbol; seems that it's placed better in case of sentence in the form of definition.
