@@ -17,6 +17,7 @@
   - [TTS Models](#tts-models)
     - [RU V1](#ru-v1)
   - [TE Models](#te-models)
+    - [EN DE RU ES V2](#en-de-ru-es-v2)
     - [EN DE RU ES V1](#en-de-ru-es-v1)
 
 # 🥇 Quality Benchmarks
@@ -665,8 +666,6 @@ You can [see for yourself](https://drive.google.com/drive/folders/1sJRRDiOkT0eck
 
 ## TE Models
 
-### EN DE RU ES V1
-
 Contrary to the popular trends we aim to provide as detailed, informative and honest metrics as possible. In this particular case, we used the following datasets for validation:
 
 - Validation subsets of our private text corpora (5,000 sentences per language);
@@ -686,7 +685,51 @@ For the correct and informative metrics calculation, the following transformatio
 - In case of multiple consecutive punctuation marks we keep only the first one;
 - For Spanish `¿¡` were discarded from the model predictions, because they aren't in the texts of the books, but in general the model places them as well;
 
-### WER
+### EN DE RU ES V2
+
+`WER_p` / `WER_c` are specified in the cells below. The baseline metrics are calculated for a naive algorithm that starts the text with a capital letter and ends it with a full stop.
+
+#### Metrics on Paragraphs
+
+**Domain - validation data:**
+
+|          |         |         | Languages |        |
+| -------- | ------- | ------- | --------- | ------ |
+|          | en      | de      | ru        | es     |
+| baseline | 14 / 19 | 13 / 41 | 17 / 20   | 10 / 16|
+| model    | 6 / 6   | 5 / 5   | 7 / 7     | 5 / 5  |
+
+**Domain - books:**
+
+|          |         |         | Languages |        |
+| -------- | ------- | ------- | --------- | ------ |
+|          | en      | de      | ru        | es     |
+| baseline | 14 / 13 | 15 / 26 | 23 / 14   | 13 / 8 |
+| model    | 12 / 7  | 11 / 8  | 18 / 10   | 12 / 6 |
+
+#### Metrics on Sentences
+
+**Domain - validation data:**
+
+|          |         |         | Languages |        |
+| -------- | ------- | ------- | --------- | ------ |
+|          | en      | de      | ru        | es     |
+| baseline | 12 / 18 | 10 / 33 | 13 / 12   | 8 / 11 |
+| model    | 5 / 4   | 5 / 4   | 7 / 4     | 5 / 4  |
+
+**Domain - books:**
+
+|          |         |         | Languages |        |
+| -------- | ------- | ------- | --------- | ------ |
+|          | en      | de      | ru        | es     |
+| baseline | 12 / 10 | 12 / 22 | 19 / 9    | 15 / 7 |
+| model    | 12 / 6  | 10 / 6  | 17 / 7    | 13 / 5 |
+
+### EN DE RU ES V1
+
+#### Metrics on Sentences
+
+##### WER
 
 `WER_p` / `WER_c` are specified in the cells below. The baseline metrics are calculated for a naive algorithm that starts the sentence with a capital letter and ends it with a full stop.
 
@@ -706,7 +749,7 @@ For the correct and informative metrics calculation, the following transformatio
 | baseline | 14 / 13 | 13 / 22 | 20 / 11   | 14 / 7 |
 | model    | 14 / 8  | 11 / 6  | 21 / 7    | 13 / 6 |
 
-### Precision / Recall / F1
+##### Precision / Recall / F1
 
 **Domain - validation data:**
 
