@@ -533,7 +533,7 @@ EN V6 metrics updated in February 2022.
 |-------------------------------------|--------|--------|---------|---------|
 |                                     | small  | xlarge | Video   | Phone   |
 |                                     | CE     | CE     | Premium | Premium |
-| AudioBooks / narration              |        |        |         |         |
+| **AudioBooks / narration**          |        |        |         |         |
 | lj                                  | 7.7    | 5.8    |         |         |
 | librispeech_test_clean              | 10.0   | 6.1    | 7.8     | 8.7     |
 | librispeech_val                     | 15.5   | 10.4   | 11.3    | 13.1    |
@@ -541,28 +541,28 @@ EN V6 metrics updated in February 2022.
 | aru                                 | 16.1   | 9.6    | 16.2    | 19.1    |
 | mls_test                            | 23.1   | 17.6   |         |         |
 | mls_dev                             | 21.1   | 15.9   |         |         |
-| Lecture / speech                    |        |        |         |         |
+| **Lecture / speech**                |        |        |         |         |
 | multi_ted_test_he                   | 15.7   | 9.9    | 15.3    | 14.1    |
 | multi_ted_test_common               | 22.5   | 16.0   | 16.9    | 16      |
 | multi_ted_val                       | 23.9   | 18.5   | 22.7    | 20.8    |
 | voxpopuli_dev                       | 21.0   | 16.8   |         |         |
 | voxpopuli_test                      | 21.9   | 17.4   |         |         |
-| Finance                             |        |        |         |         |
+| **Finance**                         |        |        |         |         |
 | kensho                              | 8.4    | 4.6    |         |         |
-| In the wild                         |        |        |         |         |
+| **In the wild**                     |        |        |         |         |
 | common_voice_val                    | 25.9   | 19.9   | 20.8    | 20.8    |
 | common_voice_test                   | 30.4   | 24.4   | 22.2    | 24      |
 | gigaspeech_test                     | 27.5   | 22.1   |         |         |
 | gigaspeech_2s_test                  | 26.1   | 20.5   |         |         |
 | fluent_ai_speech_commands           | 23.6   | 18.6   |         |         |
 | speech_commands                     | 17.0   | 15.1   |         |         |
-| VOIP / calls                        |        |        |         |         |
+| **VOIP / calls**                    |        |        |         |         |
 | voip_test                           | 19.7   | 17.5   | 19.7    | 18.3    |
 | voip_val                            | 19.3   | 17.8   |         |         |
 | vystadial_dev                       | 9.3    | 6.1    |         |         |
 | vystadial_test                      | 9.1    | 5.6    |         |         |
 | vystadial_train                     | 9.1    | 6.1    |         |         |
-| Dialects                            |        |        |         |         |
+| **Dialects**                        |        |        |         |         |
 | uk_dialects                         | 19.3   | 13.0   |         |         |
 | uk_dialects_midlands_english_female | 16.7   | 8.7    | 9.6     | 8.4     |
 | uk_dialects_southern_english_female | 17.4   | 11.3   | 10.8    | 9.3     |
@@ -582,7 +582,7 @@ EN V6 metrics updated in February 2022.
 | l2arctic_korean                     | 23.9   | 17.6   |         |         |
 | l2arctic_spanish                    | 28.7   | 22.6   |         |         |
 | l2arctic_vietnamese                 | 39.4   | 33.8   |         |         |
-| Far-field / very noisy              |        |        |         |         |
+| **Far-field / very noisy**          |        |        |         |         |
 | voices_rm2_clo_none_stu             | 17.2   | 11.1   | 21.5    | 27      |
 | voices_rm2_far_none_lav             | 30.5   | 21.4   | 27.5    | 42.3    |
 | voices_rm4_far_none_stu             | 34.3   | 25.5   | 43.2    | 43.2    |
@@ -597,7 +597,7 @@ EN V6 metrics updated in February 2022.
 |-------------------------------------|--------|--------|---------|---------|
 |                                     | small  | xlarge | Video   | Phone   |
 |                                     | EE     | EE     | Premium | Premium |
-| AudioBooks / narration              |        |        |         |         |
+| **AudioBooks / narration**          |        |        |         |         |
 | lj                                  | 5.7    | 5.0    |         |         |
 | librispeech_test_clean              | 7.5    | 5.4    | 7.8     | 8.7     |
 | librispeech_val                     | 11.6   | 8.8    | 11.3    | 13.1    |
@@ -605,28 +605,28 @@ EN V6 metrics updated in February 2022.
 | aru                                 | 10.6   | 7.2    | 16.2    | 19.1    |
 | mls_test                            | 18.3   | 14.8   |         |         |
 | mls_dev                             | 16.6   | 13.4   |         |         |
-| Lecture / speech                    |        |        |         |         |
+| **Lecture / speech**                |        |        |         |         |
 | multi_ted_test_he                   | 11.3   | 8.4    | 15.3    | 14.1    |
 | multi_ted_test_common               | 17.7   | 13.9   | 16.9    | 16      |
 | multi_ted_val                       | 20.6   | 16.8   | 22.7    | 20.8    |
 | voxpopuli_dev                       | 17.8   | 15.8   |         |         |
 | voxpopuli_test                      | 18.3   | 16.2   |         |         |
-| Finance                             |        |        |         |         |
+| **Finance**                         |        |        |         |         |
 | kensho                              | 6.3    | 4.3    |         |         |
-| In the wild                         |        |        |         |         |
+| **In the wild**                     |        |        |         |         |
 | common_voice_val                    | 18.3   | 14.9   | 20.8    | 20.8    |
 | common_voice_test                   | 22.6   | 19.1   | 22.2    | 24      |
 | gigaspeech_test                     | 23.6   | 20.6   |         |         |
 | gigaspeech_2s_test                  | 22.1   | 19.1   |         |         |
 | fluent_ai_speech_commands           | 17.2   | 15.3   |         |         |
 | speech_commands                     | 16.6   | 12.0   |         |         |
-| VOIP / calls                        |        |        |         |         |
+| **VOIP / calls**                    |        |        |         |         |
 | voip_test                           | 19.6   | 18.2   | 19.7    | 18.3    |
 | voip_val                            | 18.4   | 18.3   |         |         |
 | vystadial_dev                       | 8.2    | 6.1    |         |         |
 | vystadial_test                      | 8.3    | 5.8    |         |         |
 | vystadial_train                     | 8.7    | 6.0    |         |         |
-| Dialects                            |        |        |         |         |
+| **Dialects**                        |        |        |         |         |
 | uk_dialects                         | 13.1   | 9.7    |         |         |
 | uk_dialects_midlands_english_female | 10.1   | 6.3    | 9.6     | 8.4     |
 | uk_dialects_southern_english_female | 11.6   | 8.2    | 10.8    | 9.3     |
@@ -646,7 +646,7 @@ EN V6 metrics updated in February 2022.
 | l2arctic_korean                     | 17.5   | 13.9   |         |         |
 | l2arctic_spanish                    | 22.1   | 18.5   |         |         |
 | l2arctic_vietnamese                 | 32.1   | 28.3   |         |         |
-| Far-field / very noisy              |        |        |         |         |
+| **Far-field / very noisy**          |        |        |         |         |
 | voices_rm2_clo_none_stu             | 13.1   | 9.3    | 21.5    | 27      |
 | voices_rm2_far_none_lav             | 25.2   | 18.5   | 27.5    | 42.3    |
 | voices_rm4_far_none_stu             | 29.0   | 22.4   | 43.2    | 43.2    |
