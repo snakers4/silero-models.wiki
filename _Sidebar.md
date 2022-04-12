@@ -13,4 +13,6 @@
   * Services:
     * [Model Adaptation](https://github.com/snakers4/silero-models/wiki/Model-Adaptation)
     * [Adding New Languages](https://github.com/snakers4/silero-models/wiki/Adding-New-Languages)
+  * TTS:
+    * [SSML](https://github.com/snakers4/silero-models/wiki/SSML)
   * [FAQ](https://github.com/snakers4/silero-models/wiki/FAQ)
