@@ -11,7 +11,7 @@ There are 2 main types of STT models that we provide:
 
 ## CE
 
-Everything is provided as is under necommercial license, no commercial support / feature-requests / liability is implied.
+Everything is provided as-is under a non-commercial [License](https://github.com/snakers4/silero-models/blob/master/LICENSE), no commercial support / feature-requests / liability is implied.
 
 ## EE
 
@@ -25,7 +25,7 @@ A brief comparison of perks:
 | Basic quality            | :heavy_check_mark: | :heavy_check_mark: |
 | High quality             | :x:                | :heavy_check_mark: |
 | **Enterprise features**  |                    |                    |
-| On premise (*)           | :question:         | :heavy_check_mark: |
+| On premise               | :question:         | :heavy_check_mark: |
 | Model customization      | :x:                | :heavy_check_mark: |
 | Model adaptation         | :x:                | :heavy_check_mark: |
 | Support                  | :x:                | :heavy_check_mark: |
@@ -35,5 +35,3 @@ A brief comparison of perks:
 | Speaker ID               | :x:                | :heavy_check_mark: |
 | Gender classifier        | :x:                | :heavy_check_mark: |
 | Emotion detection        | :x:                | :heavy_check_mark: |
-
-(*)  Provided that you respect the [License](https://github.com/snakers4/silero-models/blob/master/LICENSE).
